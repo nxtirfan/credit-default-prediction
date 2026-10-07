@@ -1,4 +1,3 @@
-````markdown
 # Credit Default Prediction
 
 UTS Prediksi Modern & Machine Learning — Experiment Challenge untuk memprediksi apakah nasabah kartu kredit akan mengalami default pembayaran pada bulan berikutnya.
@@ -34,9 +33,9 @@ credit-default-prediction/
 ├── data/
 │   └── UCI_Credit_Card.csv
 ├── report/
-│   └── Credit-Default-Prediction-Report.pdf
+│   └── UTS-Credit-Default-Prediction-Report.pdf
 └── README.md
-````
+```
 
 ## Hasil
 
@@ -50,6 +49,6 @@ credit-default-prediction/
 | 4          | Tuned Random Forest                 |              0.4748 |        0.8160 |         0.6481 |      0.3677 |     0.4692 |
 | 5          | HistGradientBoosting                | **0.4799 ± 0.0021** |    **0.8192** |     **0.6653** |      0.3670 | **0.4730** |
 
-HistGradientBoosting memperoleh CV F1 tertinggi dan dipilih sebagai model final. Hasil lengkap dan pembahasan setiap eksperimen tersedia pada [Final Analysis](report/Credit-Default-Prediction-Report.pdf).
+HistGradientBoosting memperoleh CV F1 tertinggi dan dipilih sebagai model final. Hasil lengkap dan pembahasan setiap eksperimen tersedia pada [Final Analysis](report/UTS-Credit-Default-Prediction-Report.pdf).
 
 ```
