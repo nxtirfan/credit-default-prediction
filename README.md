@@ -50,5 +50,3 @@ credit-default-prediction/
 | 5          | HistGradientBoosting                | **0.4799 ± 0.0021** |    **0.8192** |     **0.6653** |      0.3670 | **0.4730** |
 
 HistGradientBoosting memperoleh CV F1 tertinggi dan dipilih sebagai model final. Hasil lengkap dan pembahasan setiap eksperimen tersedia pada [Final Analysis](report/UTS-Credit-Default-Prediction-Report.pdf).
-
-```
